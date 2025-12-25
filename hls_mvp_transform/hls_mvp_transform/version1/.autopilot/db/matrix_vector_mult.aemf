@@ -1,0 +1,892 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cdfg:DBCdfg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cdfg="http://www.autoesl.com/DBCdfg" timeStamp="1763612407254">
+  <ports id="1" name="mat" type="PortType" coreName="RAM_1P" coreId="1702129263" bitwidth="32" iftype="IfTypeRegister" arraysize="16">
+    <dataOutputObjs>call</dataOutputObjs>
+  </ports>
+  <ports id="2" name="vec_in" type="PortType" coreName="RAM_1P" coreId="1702129263" bitwidth="32" iftype="IfTypeRegister" arraysize="3">
+    <dataOutputObjs>getelementptr</dataOutputObjs>
+    <dataOutputObjs>getelementptr</dataOutputObjs>
+    <dataOutputObjs>getelementptr</dataOutputObjs>
+  </ports>
+  <ports id="3" name="vec_out" type="PortType" coreName="RAM_1P" coreId="1969317477" bitwidth="32" direction="DirOut" iftype="IfTypeRegister" arraysize="3">
+    <dataInputObjs>getelementptr</dataInputObjs>
+    <dataInputObjs>getelementptr</dataInputObjs>
+    <dataInputObjs>getelementptr</dataInputObjs>
+  </ports>
+  <edges id="80" source_obj="//@blocks.0/@node_objs.4" sink_obj="//@blocks.0/@node_objs.5"/>
+  <edges id="81" source_obj="//@ports.0" sink_obj="//@blocks.0/@node_objs.5"/>
+  <edges id="82" source_obj="//@ports.1" sink_obj="//@blocks.0/@node_objs.6"/>
+  <edges id="86" source_obj="//@blocks.0/@node_objs.6" sink_obj="//@blocks.0/@node_objs.7"/>
+  <edges id="87" source_obj="//@blocks.0/@node_objs.7" sink_obj="//@blocks.0/@node_objs.8"/>
+  <edges id="88" source_obj="//@ports.1" sink_obj="//@blocks.0/@node_objs.9"/>
+  <edges id="91" source_obj="//@blocks.0/@node_objs.9" sink_obj="//@blocks.0/@node_objs.10"/>
+  <edges id="92" source_obj="//@blocks.0/@node_objs.10" sink_obj="//@blocks.0/@node_objs.11"/>
+  <edges id="93" source_obj="//@ports.1" sink_obj="//@blocks.0/@node_objs.12"/>
+  <edges id="97" source_obj="//@blocks.0/@node_objs.12" sink_obj="//@blocks.0/@node_objs.13"/>
+  <edges id="98" source_obj="//@blocks.0/@node_objs.13" sink_obj="//@blocks.0/@node_objs.14"/>
+  <edges id="101" source_obj="//@blocks.0/@node_objs.4" sink_obj="//@blocks.0/@node_objs.15"/>
+  <edges id="102" source_obj="//@blocks.0/@node_objs.8" sink_obj="//@blocks.0/@node_objs.15"/>
+  <edges id="103" source_obj="//@blocks.0/@node_objs.11" sink_obj="//@blocks.0/@node_objs.15"/>
+  <edges id="104" source_obj="//@blocks.0/@node_objs.14" sink_obj="//@blocks.0/@node_objs.15"/>
+  <edges id="105" source_obj="//@blocks.0/@node_objs.3" sink_obj="//@blocks.0/@node_objs.15"/>
+  <edges id="106" source_obj="//@blocks.0/@node_objs.2" sink_obj="//@blocks.0/@node_objs.15"/>
+  <edges id="107" source_obj="//@blocks.0/@node_objs.1" sink_obj="//@blocks.0/@node_objs.15"/>
+  <edges id="108" source_obj="//@blocks.0/@node_objs.0" sink_obj="//@blocks.0/@node_objs.15"/>
+  <edges id="109" source_obj="//@blocks.0/@node_objs.3" sink_obj="//@blocks.0/@node_objs.16"/>
+  <edges id="110" source_obj="//@blocks.0/@node_objs.2" sink_obj="//@blocks.0/@node_objs.17"/>
+  <edges id="111" source_obj="//@blocks.0/@node_objs.1" sink_obj="//@blocks.0/@node_objs.18"/>
+  <edges id="112" source_obj="//@blocks.0/@node_objs.0" sink_obj="//@blocks.0/@node_objs.19"/>
+  <edges id="113" source_obj="//@blocks.0/@node_objs.16" sink_obj="//@blocks.0/@node_objs.20"/>
+  <edges id="116" source_obj="//@blocks.0/@node_objs.20" sink_obj="//@blocks.0/@node_objs.21"/>
+  <edges id="121" source_obj="//@blocks.0/@node_objs.20" sink_obj="//@blocks.0/@node_objs.22"/>
+  <edges id="122" source_obj="//@blocks.0/@node_objs.21" sink_obj="//@blocks.0/@node_objs.23"/>
+  <edges id="125" source_obj="//@blocks.0/@node_objs.22" sink_obj="//@blocks.0/@node_objs.24"/>
+  <edges id="128" source_obj="//@blocks.0/@node_objs.24" sink_obj="//@blocks.0/@node_objs.25"/>
+  <edges id="129" source_obj="//@blocks.0/@node_objs.23" sink_obj="//@blocks.0/@node_objs.25"/>
+  <edges id="130" source_obj="//@blocks.0/@node_objs.16" sink_obj="//@blocks.0/@node_objs.26"/>
+  <edges id="133" source_obj="//@blocks.0/@node_objs.25" sink_obj="//@blocks.0/@node_objs.27"/>
+  <edges id="134" source_obj="//@blocks.0/@node_objs.26" sink_obj="//@blocks.0/@node_objs.27"/>
+  <edges id="135" source_obj="//@blocks.0/@node_objs.28" sink_obj="//@ports.2"/>
+  <edges id="138" source_obj="//@blocks.0/@node_objs.29" sink_obj="//@ports.2"/>
+  <edges id="141" source_obj="//@blocks.0/@node_objs.30" sink_obj="//@ports.2"/>
+  <edges id="144" source_obj="//@blocks.0/@node_objs.27" sink_obj="//@blocks.0/@node_objs.31"/>
+  <edges id="145" edge_type="CtrlEdge" source_obj="//@blocks.1" sink_obj="//@blocks.0/@node_objs.31"/>
+  <edges id="146" edge_type="CtrlEdge" source_obj="//@blocks.2" sink_obj="//@blocks.0/@node_objs.31"/>
+  <edges id="149" source_obj="//@blocks.0/@node_objs.16" sink_obj="//@blocks.1/@node_objs.0"/>
+  <edges id="150" source_obj="//@blocks.0/@node_objs.19" sink_obj="//@blocks.1/@node_objs.1"/>
+  <edges id="151" source_obj="//@blocks.1/@node_objs.0" sink_obj="//@blocks.1/@node_objs.1"/>
+  <edges id="152" source_obj="//@blocks.1/@node_objs.1" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="153" source_obj="//@blocks.1/@node_objs.2" sink_obj="//@blocks.1/@node_objs.3"/>
+  <edges id="154" source_obj="//@blocks.0/@node_objs.28" sink_obj="//@blocks.1/@node_objs.3"/>
+  <edges id="155" source_obj="//@blocks.0/@node_objs.18" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="156" source_obj="//@blocks.1/@node_objs.0" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="157" source_obj="//@blocks.1/@node_objs.4" sink_obj="//@blocks.1/@node_objs.5"/>
+  <edges id="158" source_obj="//@blocks.1/@node_objs.5" sink_obj="//@blocks.1/@node_objs.6"/>
+  <edges id="159" source_obj="//@blocks.0/@node_objs.29" sink_obj="//@blocks.1/@node_objs.6"/>
+  <edges id="160" source_obj="//@blocks.0/@node_objs.17" sink_obj="//@blocks.1/@node_objs.7"/>
+  <edges id="161" source_obj="//@blocks.1/@node_objs.0" sink_obj="//@blocks.1/@node_objs.7"/>
+  <edges id="162" edge_type="CtrlEdge" source_obj="//@blocks.3" sink_obj="//@blocks.1/@node_objs.8"/>
+  <edges id="163" source_obj="//@blocks.0/@node_objs.19" sink_obj="//@blocks.2/@node_objs.0"/>
+  <edges id="164" source_obj="//@blocks.2/@node_objs.0" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="165" source_obj="//@blocks.0/@node_objs.28" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="166" source_obj="//@blocks.0/@node_objs.18" sink_obj="//@blocks.2/@node_objs.2"/>
+  <edges id="167" source_obj="//@blocks.2/@node_objs.2" sink_obj="//@blocks.2/@node_objs.3"/>
+  <edges id="168" source_obj="//@blocks.0/@node_objs.29" sink_obj="//@blocks.2/@node_objs.3"/>
+  <edges id="169" edge_type="CtrlEdge" source_obj="//@blocks.3" sink_obj="//@blocks.2/@node_objs.4"/>
+  <edges id="170" source_obj="//@blocks.0/@node_objs.17" sink_obj="//@blocks.3/@node_objs.0"/>
+  <edges id="171" edge_type="CtrlEdge" source_obj="//@blocks.2" sink_obj="//@blocks.3/@node_objs.0"/>
+  <edges id="172" source_obj="//@blocks.1/@node_objs.7" sink_obj="//@blocks.3/@node_objs.0"/>
+  <edges id="173" edge_type="CtrlEdge" source_obj="//@blocks.1" sink_obj="//@blocks.3/@node_objs.0"/>
+  <edges id="174" source_obj="//@blocks.3/@node_objs.0" sink_obj="//@blocks.3/@node_objs.1"/>
+  <edges id="175" source_obj="//@blocks.3/@node_objs.1" sink_obj="//@blocks.3/@node_objs.2"/>
+  <edges id="176" source_obj="//@blocks.0/@node_objs.30" sink_obj="//@blocks.3/@node_objs.2"/>
+  <edges id="350" edge_type="CtrlEdge" source_obj="//@blocks.0" sink_obj="//@blocks.2"/>
+  <edges id="351" edge_type="CtrlEdge" source_obj="//@blocks.0" sink_obj="//@blocks.1"/>
+  <edges id="352" edge_type="CtrlEdge" source_obj="//@blocks.1" sink_obj="//@blocks.3"/>
+  <edges id="353" edge_type="CtrlEdge" source_obj="//@blocks.2" sink_obj="//@blocks.3"/>
+  <edges id="354" edge_type="VirtEdge" source_obj="//@blocks.0/@node_objs.5" sink_obj="//@blocks.0/@node_objs.15"/>
+  <edges id="355" edge_type="VirtEdge" source_obj="//@blocks.0/@node_objs.15" sink_obj="//@blocks.0/@node_objs.16"/>
+  <edges id="356" edge_type="VirtEdge" source_obj="//@blocks.0/@node_objs.15" sink_obj="//@blocks.0/@node_objs.17"/>
+  <edges id="357" edge_type="VirtEdge" source_obj="//@blocks.0/@node_objs.15" sink_obj="//@blocks.0/@node_objs.18"/>
+  <edges id="358" edge_type="VirtEdge" source_obj="//@blocks.0/@node_objs.15" sink_obj="//@blocks.0/@node_objs.19"/>
+  <edges id="359" edge_type="VirtEdge" source_obj="//@blocks.0/@node_objs.5" sink_obj="//@blocks.0/@node_objs.15"/>
+  <blocks id="50" name="entry" type="BlockType">
+    <controlOutputObjs>if.else</controlOutputObjs>
+    <controlOutputObjs>if.then</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="4" name="Res_0_027_loc" coreId="0" bitwidth="32" opcode="alloca" m_display="0" m_topoIndex="1" m_clusterGroupNumber="-1">
+      <dataOutputObjs>call</dataOutputObjs>
+      <dataOutputObjs>load</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="5" name="Res_1_028_loc" coreId="536888653" bitwidth="32" opcode="alloca" m_display="0" m_topoIndex="2" m_clusterGroupNumber="-1">
+      <dataOutputObjs>call</dataOutputObjs>
+      <dataOutputObjs>load</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="6" name="Res_2_029_loc" coreId="0" bitwidth="32" opcode="alloca" m_display="0" m_topoIndex="3" m_clusterGroupNumber="-1">
+      <dataOutputObjs>call</dataOutputObjs>
+      <dataOutputObjs>load</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="7" name="w_loc" coreId="774778400" bitwidth="32" opcode="alloca" m_display="0" m_topoIndex="4" m_clusterGroupNumber="-1">
+      <dataOutputObjs>call</dataOutputObjs>
+      <dataOutputObjs>load</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="22" name="M" lineNumber="36" originalName="M" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="M_U" coreName="RAM_1WnR" implIndex="auto" control="no" opType="rom_np" coreId="83" contextFuncName="matrix_vector_mult" bitwidth="32" opcode="alloca" m_display="0" m_topoIndex="5" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="36" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataOutputObjs>call</dataOutputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="23" name="_ln0" rtlName="grp_matrix_vector_mult_Pipeline_Load_Matrix_Row_Load_Matrix_Col_fu_155" coreId="1431323424" opcode="call" nodeLatency="1" m_display="0" m_topoIndex="6" m_clusterGroupNumber="-1">
+      <dataInputObjs>alloca</dataInputObjs>
+      <dataInputObjs>mat</dataInputObjs>
+      <constName>matrix_vector_mult_Pipeline_Load_Matrix_Row_Load_Matrix_Col</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="24" name="vec_in_addr" lineNumber="54" fileName="source/matrix_mult.cpp" fileDirectory=".." coreId="151" contextFuncName="matrix_vector_mult" bitwidth="2" opcode="getelementptr" m_display="0" m_topoIndex="7" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="54" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>vec_in</dataInputObjs>
+      <dataOutputObjs>load</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="25" name="vec_in_load" lineNumber="54" fileName="source/matrix_mult.cpp" fileDirectory=".." coreName="RAM_1P" implIndex="auto" control="no" opType="ram_1p" coreId="86" contextFuncName="matrix_vector_mult" bitwidth="32" opcode="load" nodeLatency="1" m_display="0" m_delay="2.33" m_topoIndex="8" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="54" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>getelementptr</dataInputObjs>
+      <dataOutputObjs>bitcast</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="26" name="V" lineNumber="54" originalName="V" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="V_fu_193_p1" coreId="840979276" contextFuncName="matrix_vector_mult" bitwidth="32" opcode="bitcast" nodeLabel="3.0" m_display="0" m_topoIndex="13" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="54" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="27" name="vec_in_addr_1" lineNumber="55" fileName="source/matrix_mult.cpp" fileDirectory=".." coreId="0" contextFuncName="matrix_vector_mult" bitwidth="2" opcode="getelementptr" nodeLabel="1.0" m_display="0" m_topoIndex="9" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="55" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>vec_in</dataInputObjs>
+      <dataOutputObjs>load</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="28" name="vec_in_load_1" lineNumber="55" fileName="source/matrix_mult.cpp" fileDirectory=".." coreName="RAM_1P" implIndex="auto" control="no" opType="ram_1p" coreId="86" contextFuncName="matrix_vector_mult" bitwidth="32" opcode="load" nodeLabel="1.0" nodeLatency="1" m_display="0" m_delay="2.33" m_topoIndex="10" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="55" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>getelementptr</dataInputObjs>
+      <dataOutputObjs>bitcast</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="29" name="V_1" lineNumber="55" originalName="V" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="V_1_fu_197_p1" coreId="1869611054" contextFuncName="matrix_vector_mult" bitwidth="32" opcode="bitcast" nodeLabel="3.0" m_display="0" m_topoIndex="14" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="55" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="30" name="vec_in_addr_2" lineNumber="56" fileName="source/matrix_mult.cpp" fileDirectory=".." coreId="788537856" contextFuncName="matrix_vector_mult" bitwidth="2" opcode="getelementptr" nodeLabel="2.0" m_display="0" m_topoIndex="11" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="56" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>vec_in</dataInputObjs>
+      <dataOutputObjs>load</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="31" name="vec_in_load_2" lineNumber="56" fileName="source/matrix_mult.cpp" fileDirectory=".." coreName="RAM_1P" implIndex="auto" control="no" opType="ram_1p" coreId="86" contextFuncName="matrix_vector_mult" bitwidth="32" opcode="load" nodeLabel="2.0" nodeLatency="1" m_display="0" m_delay="2.33" m_topoIndex="12" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="56" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>getelementptr</dataInputObjs>
+      <dataOutputObjs>bitcast</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="32" name="V_2" lineNumber="56" originalName="V" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="V_2_fu_201_p1" coreId="1819042080" contextFuncName="matrix_vector_mult" bitwidth="32" opcode="bitcast" nodeLabel="3.0" m_display="0" m_topoIndex="15" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="56" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>call</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="33" name="_ln54" lineNumber="54" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="grp_matrix_vector_mult_Pipeline_Calc_Row_fu_163" coreId="0" contextFuncName="matrix_vector_mult" opcode="call" nodeLabel="3.0" nodeLatency="1" m_display="0" m_topoIndex="16" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="54" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>alloca</dataInputObjs>
+      <dataInputObjs>bitcast</dataInputObjs>
+      <dataInputObjs>bitcast</dataInputObjs>
+      <dataInputObjs>bitcast</dataInputObjs>
+      <dataInputObjs>alloca</dataInputObjs>
+      <dataInputObjs>alloca</dataInputObjs>
+      <dataInputObjs>alloca</dataInputObjs>
+      <dataInputObjs>alloca</dataInputObjs>
+      <constName>matrix_vector_mult_Pipeline_Calc_Row</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="34" name="w_loc_load" coreId="1701978112" bitwidth="32" opcode="load" nodeLabel="5.0" m_display="0" m_topoIndex="17" m_clusterGroupNumber="-1">
+      <dataInputObjs>alloca</dataInputObjs>
+      <dataOutputObjs>bitcast</dataOutputObjs>
+      <dataOutputObjs>fcmp</dataOutputObjs>
+      <dataOutputObjs>fdiv</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="35" name="Res_2_029_loc_load" coreId="0" bitwidth="32" opcode="load" nodeLabel="6.0" m_display="0" m_topoIndex="19" m_clusterGroupNumber="-1">
+      <dataInputObjs>alloca</dataInputObjs>
+      <dataOutputObjs>fmul</dataOutputObjs>
+      <dataOutputObjs>phi</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="36" name="Res_1_028_loc_load" coreId="0" bitwidth="32" opcode="load" nodeLabel="6.0" m_display="0" m_topoIndex="20" m_clusterGroupNumber="-1">
+      <dataInputObjs>alloca</dataInputObjs>
+      <dataOutputObjs>fmul</dataOutputObjs>
+      <dataOutputObjs>bitcast</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="37" name="Res_0_027_loc_load" coreId="0" bitwidth="32" opcode="load" nodeLabel="6.0" m_display="0" m_topoIndex="21" m_clusterGroupNumber="-1">
+      <dataInputObjs>alloca</dataInputObjs>
+      <dataOutputObjs>fmul</dataOutputObjs>
+      <dataOutputObjs>bitcast</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="38" name="bitcast_ln83" lineNumber="83" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="bitcast_ln83_fu_219_p1" coreId="4294967295" contextFuncName="matrix_vector_mult" bitwidth="32" opcode="bitcast" nodeLabel="6.0" m_display="0" m_topoIndex="22" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="83" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>partselect</dataOutputObjs>
+      <dataOutputObjs>trunc</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="39" name="tmp" lineNumber="83" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="tmp_fu_222_p4" coreId="4294967295" contextFuncName="matrix_vector_mult" bitwidth="8" opcode="partselect" nodeLabel="6.0" m_display="0" m_topoIndex="23" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="83" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>bitcast</dataInputObjs>
+      <dataOutputObjs>icmp</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="40" name="trunc_ln83" lineNumber="83" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="trunc_ln83_fu_232_p1" coreId="4294967295" contextFuncName="matrix_vector_mult" bitwidth="23" opcode="trunc" nodeLabel="6.0" m_display="0" m_topoIndex="24" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="83" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>bitcast</dataInputObjs>
+      <dataOutputObjs>icmp</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="41" name="icmp_ln83" lineNumber="83" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="icmp_ln83_fu_236_p2" coreName="Cmp" implIndex="auto" control="no" opType="icmp" coreId="9" contextFuncName="matrix_vector_mult" bitwidth="1" opcode="icmp" nodeLabel="6.0" m_display="0" m_delay="1.62" m_topoIndex="25" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="83" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>partselect</dataInputObjs>
+      <dataOutputObjs>or</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="42" name="icmp_ln83_1" lineNumber="83" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="fmul_32ns_32ns_32_4_max_dsp_1_U20" coreName="Cmp" implIndex="auto" control="no" opType="icmp" coreId="9" contextFuncName="matrix_vector_mult" bitwidth="1" opcode="icmp" nodeLabel="6.0" m_display="0" m_delay="2.54" m_topoIndex="26" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="83" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>trunc</dataInputObjs>
+      <dataOutputObjs>or</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="43" name="or_ln83" lineNumber="83" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="or_ln83_fu_248_p2" coreName="LogicGate" implIndex="auto" control="no" opType="or" coreId="74" contextFuncName="matrix_vector_mult" bitwidth="1" opcode="or" nodeLabel="6.0" m_display="0" m_topoIndex="27" m_clusterGroupNumber="1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="83" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>icmp</dataInputObjs>
+      <dataInputObjs>icmp</dataInputObjs>
+      <dataOutputObjs>and</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="44" name="tmp_1" lineNumber="83" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="fcmp_32ns_32ns_1_2_no_dsp_1_U23" coreName="FCompare" implIndex="auto" control="no" opType="fcmp" coreId="19" contextFuncName="matrix_vector_mult" bitwidth="1" opcode="fcmp" nodeLabel="5.0" nodeLatency="1" m_display="0" m_delay="5.09" m_topoIndex="18" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="83" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>and</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="45" name="and_ln83" lineNumber="83" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="fmul_32ns_32ns_32_4_max_dsp_1_U21" coreName="LogicGate" implIndex="auto" control="no" opType="and" coreId="74" contextFuncName="matrix_vector_mult" bitwidth="1" opcode="and" nodeLabel="6.0" m_display="0" m_delay="0.97" m_topoIndex="28" m_clusterGroupNumber="1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="83" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>or</dataInputObjs>
+      <dataInputObjs>fcmp</dataInputObjs>
+      <dataOutputObjs>br</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="46" name="vec_out_addr" lineNumber="90" fileName="source/matrix_mult.cpp" fileDirectory=".." coreId="0" contextFuncName="matrix_vector_mult" bitwidth="2" opcode="getelementptr" nodeLabel="6.0" m_display="0" m_topoIndex="29" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="90" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataOutputObjs>vec_out</dataOutputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="47" name="vec_out_addr_1" lineNumber="91" fileName="source/matrix_mult.cpp" fileDirectory=".." coreId="0" contextFuncName="matrix_vector_mult" bitwidth="2" opcode="getelementptr" nodeLabel="6.0" m_display="0" m_topoIndex="30" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="91" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataOutputObjs>vec_out</dataOutputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="48" name="vec_out_addr_2" lineNumber="92" fileName="source/matrix_mult.cpp" fileDirectory=".." coreId="2554420992" contextFuncName="matrix_vector_mult" bitwidth="2" opcode="getelementptr" nodeLabel="6.0" m_display="0" m_topoIndex="31" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="92" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataOutputObjs>vec_out</dataOutputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="49" name="br_ln83" lineNumber="83" fileName="source/matrix_mult.cpp" fileDirectory=".." coreId="0" contextFuncName="matrix_vector_mult" opcode="br" nodeLabel="6.0" m_display="0" m_topoIndex="32" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="83" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>and</dataInputObjs>
+      <controlInputObjs>if.then</controlInputObjs>
+      <controlInputObjs>if.else</controlInputObjs>
+    </node_objs>
+    <fileValidLineNumbers fileName="source/matrix_mult.cpp">
+      <validLinenumbers>36</validLinenumbers>
+      <validLinenumbers>54</validLinenumbers>
+      <validLinenumbers>55</validLinenumbers>
+      <validLinenumbers>56</validLinenumbers>
+      <validLinenumbers>83</validLinenumbers>
+      <validLinenumbers>90</validLinenumbers>
+      <validLinenumbers>91</validLinenumbers>
+      <validLinenumbers>92</validLinenumbers>
+    </fileValidLineNumbers>
+  </blocks>
+  <blocks id="60" name="if.then" type="BlockType">
+    <controlInputObjs>entry</controlInputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <controlOutputObjs>phi</controlOutputObjs>
+    <controlOutputObjs>if.end</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="51" name="inv_w" lineNumber="84" originalName="inv_w" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="fdiv_32ns_32ns_32_16_no_dsp_1_U22" coreName="FDiv" implIndex="fabric" control="no" opType="fdiv" coreId="20" contextFuncName="matrix_vector_mult" bitwidth="32" opcode="fdiv" nodeLabel="6.0" nodeLatency="15" m_display="0" m_delay="6.3" m_topoIndex="33" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="84" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>fmul</dataOutputObjs>
+      <dataOutputObjs>fmul</dataOutputObjs>
+      <dataOutputObjs>fmul</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="52" name="mul1" lineNumber="85" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="fmul_32ns_32ns_32_4_max_dsp_1_U20" coreName="FMul_maxdsp" implIndex="maxdsp" control="no" opType="fmul" coreId="30" contextFuncName="matrix_vector_mult" bitwidth="32" opcode="fmul" nodeLabel="22.0" nodeLatency="3" m_display="0" m_delay="5.78" m_topoIndex="36" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="85" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataInputObjs>fdiv</dataInputObjs>
+      <dataOutputObjs>bitcast</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="53" name="bitcast_ln85" lineNumber="85" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="bitcast_ln85_fu_265_p1" coreId="0" contextFuncName="matrix_vector_mult" bitwidth="32" opcode="bitcast" nodeLabel="25.0" m_display="0" m_topoIndex="39" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="85" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>fmul</dataInputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="54" name="vec_out_addr_write_ln85" lineNumber="85" fileName="source/matrix_mult.cpp" fileDirectory=".." coreName="RAM_1P" implIndex="auto" control="no" opType="ram_1p" coreId="86" contextFuncName="matrix_vector_mult" opcode="store" nodeLabel="25.0" m_display="0" m_delay="2.33" m_topoIndex="40" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="85" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>bitcast</dataInputObjs>
+      <dataInputObjs>getelementptr</dataInputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="55" name="mul2" lineNumber="86" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="fmul_32ns_32ns_32_4_max_dsp_1_U20" coreName="FMul_maxdsp" implIndex="maxdsp" control="no" opType="fmul" coreId="30" contextFuncName="matrix_vector_mult" bitwidth="32" opcode="fmul" nodeLabel="23.0" nodeLatency="3" m_display="0" m_delay="5.78" m_topoIndex="37" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="86" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataInputObjs>fdiv</dataInputObjs>
+      <dataOutputObjs>bitcast</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="56" name="bitcast_ln86" lineNumber="86" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="bitcast_ln86_fu_270_p1" coreId="4294967295" contextFuncName="matrix_vector_mult" bitwidth="32" opcode="bitcast" nodeLabel="26.0" m_display="0" m_topoIndex="41" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="86" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>fmul</dataInputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="57" name="vec_out_addr_1_write_ln86" lineNumber="86" fileName="source/matrix_mult.cpp" fileDirectory=".." coreName="RAM_1P" implIndex="auto" control="no" opType="ram_1p" coreId="86" contextFuncName="matrix_vector_mult" opcode="store" nodeLabel="26.0" m_display="0" m_delay="2.33" m_topoIndex="42" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="86" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>bitcast</dataInputObjs>
+      <dataInputObjs>getelementptr</dataInputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="58" name="mul3" lineNumber="87" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="fmul_32ns_32ns_32_4_max_dsp_1_U21" coreName="FMul_maxdsp" implIndex="maxdsp" control="no" opType="fmul" coreId="30" contextFuncName="matrix_vector_mult" bitwidth="32" opcode="fmul" nodeLabel="23.0" nodeLatency="3" m_display="0" m_delay="5.78" m_topoIndex="38" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="87" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataInputObjs>fdiv</dataInputObjs>
+      <dataOutputObjs>phi</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="59" name="br_ln88" lineNumber="88" fileName="source/matrix_mult.cpp" fileDirectory=".." coreId="2554824192" contextFuncName="matrix_vector_mult" opcode="br" nodeLabel="26.0" m_display="0" m_delay="1.58" m_topoIndex="43" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="88" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <controlInputObjs>if.end</controlInputObjs>
+    </node_objs>
+    <fileValidLineNumbers fileName="source/matrix_mult.cpp">
+      <validLinenumbers>84</validLinenumbers>
+      <validLinenumbers>85</validLinenumbers>
+      <validLinenumbers>86</validLinenumbers>
+      <validLinenumbers>87</validLinenumbers>
+      <validLinenumbers>88</validLinenumbers>
+    </fileValidLineNumbers>
+  </blocks>
+  <blocks id="66" name="if.else" type="BlockType">
+    <controlInputObjs>entry</controlInputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <controlOutputObjs>phi</controlOutputObjs>
+    <controlOutputObjs>if.end</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="61" name="bitcast_ln90" lineNumber="90" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="bitcast_ln90_fu_260_p1" coreId="0" contextFuncName="matrix_vector_mult" bitwidth="32" opcode="bitcast" nodeLabel="6.0" m_display="0" m_topoIndex="34" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="90" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="62" name="vec_out_addr_write_ln90" lineNumber="90" fileName="source/matrix_mult.cpp" fileDirectory=".." coreName="RAM_1P" implIndex="auto" control="no" opType="ram_1p" coreId="86" contextFuncName="matrix_vector_mult" opcode="store" nodeLabel="6.0" m_display="0" m_delay="2.33" m_topoIndex="35" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="90" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>bitcast</dataInputObjs>
+      <dataInputObjs>getelementptr</dataInputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="63" name="bitcast_ln91" lineNumber="91" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="bitcast_ln91_fu_275_p1" coreId="2554420992" contextFuncName="matrix_vector_mult" bitwidth="32" opcode="bitcast" nodeLabel="27.0" m_display="0" m_topoIndex="44" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="91" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="64" name="vec_out_addr_1_write_ln91" lineNumber="91" fileName="source/matrix_mult.cpp" fileDirectory=".." coreName="RAM_1P" implIndex="auto" control="no" opType="ram_1p" coreId="86" contextFuncName="matrix_vector_mult" opcode="store" nodeLabel="27.0" m_display="0" m_delay="2.33" m_topoIndex="45" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="91" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>bitcast</dataInputObjs>
+      <dataInputObjs>getelementptr</dataInputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="65" name="br_ln0" coreId="0" opcode="br" nodeLabel="27.0" m_display="0" m_delay="1.58" m_topoIndex="46" m_clusterGroupNumber="-1">
+      <controlInputObjs>if.end</controlInputObjs>
+    </node_objs>
+    <fileValidLineNumbers fileName="source/matrix_mult.cpp">
+      <validLinenumbers>90</validLinenumbers>
+      <validLinenumbers>91</validLinenumbers>
+    </fileValidLineNumbers>
+  </blocks>
+  <blocks id="71" name="if.end" type="BlockType">
+    <controlInputObjs>if.then</controlInputObjs>
+    <controlInputObjs>if.else</controlInputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="67" name="storemerge_in" lineNumber="87" fileName="source/matrix_mult.cpp" fileDirectory=".." coreId="0" contextFuncName="matrix_vector_mult" bitwidth="32" opcode="phi" nodeLabel="28.0" m_display="0" m_topoIndex="47" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="87" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataInputObjs>fmul</dataInputObjs>
+      <dataOutputObjs>bitcast</dataOutputObjs>
+      <controlInputObjs>if.else</controlInputObjs>
+      <controlInputObjs>if.then</controlInputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="68" name="bitcast_ln87" lineNumber="87" fileName="source/matrix_mult.cpp" fileDirectory=".." rtlName="bitcast_ln87_fu_279_p1" coreId="4294967295" contextFuncName="matrix_vector_mult" bitwidth="32" opcode="bitcast" nodeLabel="28.0" m_display="0" m_topoIndex="48" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="87" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>phi</dataInputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="69" name="vec_out_addr_2_write_ln87" lineNumber="87" fileName="source/matrix_mult.cpp" fileDirectory=".." coreName="RAM_1P" implIndex="auto" control="no" opType="ram_1p" coreId="86" contextFuncName="matrix_vector_mult" opcode="store" nodeLabel="28.0" m_display="0" m_delay="2.33" m_topoIndex="49" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="87" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+      <dataInputObjs>bitcast</dataInputObjs>
+      <dataInputObjs>getelementptr</dataInputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="70" name="_ln94" lineNumber="94" fileName="source/matrix_mult.cpp" fileDirectory=".." coreId="1868785011" contextFuncName="matrix_vector_mult" opcode="ret" nodeLabel="28.0" m_display="0" m_topoIndex="50" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="source/matrix_mult.cpp" linenumber="94" fileDirectory="D:\Xilinx\Projects\ece385_final_project_v2\hls_mvp_transform" functionName="matrix_vector_mult"/>
+    </node_objs>
+    <fileValidLineNumbers fileName="source/matrix_mult.cpp">
+      <validLinenumbers>87</validLinenumbers>
+      <validLinenumbers>94</validLinenumbers>
+    </fileValidLineNumbers>
+  </blocks>
+  <ScheduleInfo time="0"/>
+  <ScheduleInfo time="1"/>
+  <ScheduleInfo time="2"/>
+  <ScheduleInfo time="3"/>
+  <ScheduleInfo time="4"/>
+  <ScheduleInfo time="5"/>
+  <ScheduleInfo time="6"/>
+  <ScheduleInfo time="7"/>
+  <ScheduleInfo time="8"/>
+  <ScheduleInfo time="9"/>
+  <ScheduleInfo time="10"/>
+  <ScheduleInfo time="11"/>
+  <ScheduleInfo time="12"/>
+  <ScheduleInfo time="13"/>
+  <ScheduleInfo time="14"/>
+  <ScheduleInfo time="15"/>
+  <ScheduleInfo time="16"/>
+  <ScheduleInfo time="17"/>
+  <ScheduleInfo time="18"/>
+  <ScheduleInfo time="19"/>
+  <ScheduleInfo time="20"/>
+  <ScheduleInfo time="21"/>
+  <ScheduleInfo time="22"/>
+  <ScheduleInfo time="23"/>
+  <ScheduleInfo time="24"/>
+  <ScheduleInfo time="25"/>
+  <ScheduleInfo time="26"/>
+  <ScheduleInfo time="27"/>
+  <ScheduleInfo time="28"/>
+  <regnodes realName="vec_out_addr_1_reg_368">
+    <nodeIds>47</nodeIds>
+  </regnodes>
+  <regnodes realName="Res_2_029_loc_reg_296">
+    <nodeIds>6</nodeIds>
+  </regnodes>
+  <regnodes realName="vec_in_addr_2_reg_328">
+    <nodeIds>30</nodeIds>
+  </regnodes>
+  <regnodes realName="V_1_reg_338">
+    <nodeIds>29</nodeIds>
+  </regnodes>
+  <regnodes realName="vec_in_load_reg_313">
+    <nodeIds>25</nodeIds>
+  </regnodes>
+  <regnodes realName="w_loc_reg_302">
+    <nodeIds>7</nodeIds>
+  </regnodes>
+  <regnodes realName="inv_w_reg_378">
+    <nodeIds>51</nodeIds>
+  </regnodes>
+  <regnodes realName="storemerge_in_reg_146">
+    <nodeIds>67</nodeIds>
+  </regnodes>
+  <regnodes realName="V_2_reg_343">
+    <nodeIds>32</nodeIds>
+  </regnodes>
+  <regnodes realName="vec_out_addr_2_reg_373">
+    <nodeIds>48</nodeIds>
+  </regnodes>
+  <regnodes realName="Res_1_028_loc_reg_290">
+    <nodeIds>5</nodeIds>
+  </regnodes>
+  <regnodes realName="vec_out_addr_reg_363">
+    <nodeIds>46</nodeIds>
+  </regnodes>
+  <regnodes realName="Res_0_027_loc_reg_284">
+    <nodeIds>4</nodeIds>
+  </regnodes>
+  <regnodes realName="mul3_reg_384">
+    <nodeIds>58</nodeIds>
+  </regnodes>
+  <regnodes realName="V_reg_333">
+    <nodeIds>26</nodeIds>
+  </regnodes>
+  <regnodes realName="vec_in_addr_reg_308">
+    <nodeIds>24</nodeIds>
+  </regnodes>
+  <regnodes realName="vec_in_addr_1_reg_318">
+    <nodeIds>27</nodeIds>
+  </regnodes>
+  <regnodes realName="vec_in_load_1_reg_323">
+    <nodeIds>28</nodeIds>
+  </regnodes>
+  <expressionNodes realName="bitcast_ln83_fu_219">
+    <nodeIds>38</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="icmp_ln83_1_fu_242">
+    <nodeIds>42</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="trunc_ln83_fu_232">
+    <nodeIds>40</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="w_loc_fu_76">
+    <nodeIds>7</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="or_ln83_fu_248">
+    <nodeIds>43</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="vec_in_addr_gep_fu_84">
+    <nodeIds>24</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="bitcast_ln91_fu_275">
+    <nodeIds>63</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="bitcast_ln87_fu_279">
+    <nodeIds>68</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="vec_in_addr_1_gep_fu_98">
+    <nodeIds>27</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="bitcast_ln86_fu_270">
+    <nodeIds>56</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="vec_out_addr_1_gep_fu_124">
+    <nodeIds>47</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="Res_2_029_loc_fu_72">
+    <nodeIds>6</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="V_2_fu_201">
+    <nodeIds>32</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="tmp_fu_222">
+    <nodeIds>39</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="V_fu_193">
+    <nodeIds>26</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="storemerge_in_phi_fu_149">
+    <nodeIds>67</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="vec_in_addr_2_gep_fu_107">
+    <nodeIds>30</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="M_alloca_fu_80">
+    <nodeIds>22</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="icmp_ln83_fu_236">
+    <nodeIds>41</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="vec_out_addr_2_gep_fu_132">
+    <nodeIds>48</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="vec_out_addr_gep_fu_116">
+    <nodeIds>46</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="bitcast_ln85_fu_265">
+    <nodeIds>53</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="Res_0_027_loc_fu_64">
+    <nodeIds>4</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="V_1_fu_197">
+    <nodeIds>29</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="bitcast_ln90_fu_260">
+    <nodeIds>61</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="Res_1_028_loc_fu_68">
+    <nodeIds>5</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="and_ln83_fu_254">
+    <nodeIds>45</nodeIds>
+  </expressionNodes>
+  <moduleNodes realName="grp_fu_183">
+    <nodeIds>51</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_matrix_vector_mult_Pipeline_Load_Matrix_Row_Load_Matrix_Col_fu_155">
+    <nodeIds>23</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_fu_179">
+    <nodeIds>58</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_matrix_vector_mult_Pipeline_Calc_Row_fu_163">
+    <nodeIds>33</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_fu_175">
+    <nodeIds>52</nodeIds>
+    <nodeIds>55</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_fu_188">
+    <nodeIds>44</nodeIds>
+  </moduleNodes>
+  <ioNodes realName="Res_2_029_loc_load_load_fu_210">
+    <nodeIds>35</nodeIds>
+  </ioNodes>
+  <ioNodes realName="w_loc_load_load_fu_206">
+    <nodeIds>34</nodeIds>
+  </ioNodes>
+  <ioNodes realName="Res_1_028_loc_load_load_fu_213">
+    <nodeIds>36</nodeIds>
+  </ioNodes>
+  <ioNodes realName="Res_0_027_loc_load_load_fu_216">
+    <nodeIds>37</nodeIds>
+  </ioNodes>
+  <memoryPorts dataString="vec_in">
+    <nodeIds>25</nodeIds>
+    <nodeIds>28</nodeIds>
+    <nodeIds>31</nodeIds>
+  </memoryPorts>
+  <memoryPorts dataString="vec_out">
+    <nodeIds>62</nodeIds>
+    <nodeIds>54</nodeIds>
+    <nodeIds>57</nodeIds>
+    <nodeIds>64</nodeIds>
+    <nodeIds>69</nodeIds>
+  </memoryPorts>
+  <ioPorts name="vec_in(p0)">
+    <contents name="load">
+      <nodeIds>25</nodeIds>
+      <nodeIds>28</nodeIds>
+      <nodeIds>31</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="vec_out(p0)">
+    <contents name="store">
+      <nodeIds>62</nodeIds>
+      <nodeIds>54</nodeIds>
+      <nodeIds>57</nodeIds>
+      <nodeIds>64</nodeIds>
+      <nodeIds>69</nodeIds>
+    </contents>
+  </ioPorts>
+  <fsm>
+    <states id="1">
+      <operations id="4" stage="1" latency="1"/>
+      <operations id="5" stage="1" latency="1"/>
+      <operations id="6" stage="1" latency="1"/>
+      <operations id="7" stage="1" latency="1"/>
+      <operations id="22" stage="1" latency="1"/>
+      <operations id="23" stage="2" latency="2"/>
+      <operations id="24" stage="1" latency="1"/>
+      <operations id="25" stage="2" latency="2"/>
+    </states>
+    <states id="2">
+      <operations id="23" stage="1" latency="2"/>
+      <operations id="25" stage="1" latency="2"/>
+      <operations id="27" stage="1" latency="1"/>
+      <operations id="28" stage="2" latency="2"/>
+    </states>
+    <states id="3">
+      <operations id="28" stage="1" latency="2"/>
+      <operations id="30" stage="1" latency="1"/>
+      <operations id="31" stage="2" latency="2"/>
+    </states>
+    <states id="4">
+      <operations id="26" stage="1" latency="1"/>
+      <operations id="29" stage="1" latency="1"/>
+      <operations id="31" stage="1" latency="2"/>
+      <operations id="32" stage="1" latency="1"/>
+      <operations id="33" stage="2" latency="2"/>
+    </states>
+    <states id="5">
+      <operations id="33" stage="1" latency="2"/>
+    </states>
+    <states id="6">
+      <operations id="34" stage="1" latency="1"/>
+      <operations id="44" stage="2" latency="2"/>
+    </states>
+    <states id="7">
+      <operations id="8" stage="1" latency="1"/>
+      <operations id="9" stage="1" latency="1"/>
+      <operations id="10" stage="1" latency="1"/>
+      <operations id="11" stage="1" latency="1"/>
+      <operations id="12" stage="1" latency="1"/>
+      <operations id="13" stage="1" latency="1"/>
+      <operations id="14" stage="1" latency="1"/>
+      <operations id="15" stage="1" latency="1"/>
+      <operations id="16" stage="1" latency="1"/>
+      <operations id="17" stage="1" latency="1"/>
+      <operations id="18" stage="1" latency="1"/>
+      <operations id="19" stage="1" latency="1"/>
+      <operations id="20" stage="1" latency="1"/>
+      <operations id="21" stage="1" latency="1"/>
+      <operations id="35" stage="1" latency="1"/>
+      <operations id="36" stage="1" latency="1"/>
+      <operations id="37" stage="1" latency="1"/>
+      <operations id="38" stage="1" latency="1"/>
+      <operations id="39" stage="1" latency="1"/>
+      <operations id="40" stage="1" latency="1"/>
+      <operations id="41" stage="1" latency="1"/>
+      <operations id="42" stage="1" latency="1"/>
+      <operations id="43" stage="1" latency="1"/>
+      <operations id="44" stage="1" latency="2"/>
+      <operations id="45" stage="1" latency="1"/>
+      <operations id="46" stage="1" latency="1"/>
+      <operations id="47" stage="1" latency="1"/>
+      <operations id="48" stage="1" latency="1"/>
+      <operations id="49" stage="1" latency="1"/>
+      <operations id="51" stage="16" latency="16"/>
+      <operations id="61" stage="1" latency="1"/>
+      <operations id="62" stage="1" latency="1"/>
+    </states>
+    <states id="8">
+      <operations id="51" stage="15" latency="16"/>
+    </states>
+    <states id="9">
+      <operations id="51" stage="14" latency="16"/>
+    </states>
+    <states id="10">
+      <operations id="51" stage="13" latency="16"/>
+    </states>
+    <states id="11">
+      <operations id="51" stage="12" latency="16"/>
+    </states>
+    <states id="12">
+      <operations id="51" stage="11" latency="16"/>
+    </states>
+    <states id="13">
+      <operations id="51" stage="10" latency="16"/>
+    </states>
+    <states id="14">
+      <operations id="51" stage="9" latency="16"/>
+    </states>
+    <states id="15">
+      <operations id="51" stage="8" latency="16"/>
+    </states>
+    <states id="16">
+      <operations id="51" stage="7" latency="16"/>
+    </states>
+    <states id="17">
+      <operations id="51" stage="6" latency="16"/>
+    </states>
+    <states id="18">
+      <operations id="51" stage="5" latency="16"/>
+    </states>
+    <states id="19">
+      <operations id="51" stage="4" latency="16"/>
+    </states>
+    <states id="20">
+      <operations id="51" stage="3" latency="16"/>
+    </states>
+    <states id="21">
+      <operations id="51" stage="2" latency="16"/>
+    </states>
+    <states id="22">
+      <operations id="51" stage="1" latency="16"/>
+    </states>
+    <states id="23">
+      <operations id="52" stage="4" latency="4"/>
+    </states>
+    <states id="24">
+      <operations id="52" stage="3" latency="4"/>
+      <operations id="55" stage="4" latency="4"/>
+      <operations id="58" stage="4" latency="4"/>
+    </states>
+    <states id="25">
+      <operations id="52" stage="2" latency="4"/>
+      <operations id="55" stage="3" latency="4"/>
+      <operations id="58" stage="3" latency="4"/>
+    </states>
+    <states id="26">
+      <operations id="52" stage="1" latency="4"/>
+      <operations id="53" stage="1" latency="1"/>
+      <operations id="54" stage="1" latency="1"/>
+      <operations id="55" stage="2" latency="4"/>
+      <operations id="58" stage="2" latency="4"/>
+    </states>
+    <states id="27">
+      <operations id="55" stage="1" latency="4"/>
+      <operations id="56" stage="1" latency="1"/>
+      <operations id="57" stage="1" latency="1"/>
+      <operations id="58" stage="1" latency="4"/>
+      <operations id="59" stage="1" latency="1"/>
+    </states>
+    <states id="28">
+      <operations id="63" stage="1" latency="1"/>
+      <operations id="64" stage="1" latency="1"/>
+      <operations id="65" stage="1" latency="1"/>
+    </states>
+    <states id="29">
+      <operations id="67" stage="1" latency="1"/>
+      <operations id="68" stage="1" latency="1"/>
+      <operations id="69" stage="1" latency="1"/>
+      <operations id="70" stage="1" latency="1"/>
+    </states>
+    <transitions inState="1" outState="2">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="2" outState="3">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="3" outState="4">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="4" outState="5">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="5" outState="6">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="6" outState="7">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="7" outState="8">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="7" outState="28">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="8" outState="9">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="9" outState="10">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="10" outState="11">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="11" outState="12">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="12" outState="13">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="13" outState="14">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="14" outState="15">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="15" outState="16">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="16" outState="17">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="17" outState="18">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="18" outState="19">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="19" outState="20">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="20" outState="21">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="21" outState="22">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="22" outState="23">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="23" outState="24">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="24" outState="25">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="25" outState="26">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="26" outState="27">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="27" outState="29">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="28" outState="29">
+      <condition id="-1"/>
+    </transitions>
+  </fsm>
+  <CFGRegionsRoot>
+    <cfgRegions mId="1" mTag="matrix_vector_mult" mII="-1" mDepth="-1" mMinTripCount="-1" mMaxTripCount="-1" mMinLatency="55" mMaxLatency="74">
+      <basicBlocks>50</basicBlocks>
+      <basicBlocks>60</basicBlocks>
+      <basicBlocks>66</basicBlocks>
+      <basicBlocks>71</basicBlocks>
+      <mDfPipe/>
+    </cfgRegions>
+  </CFGRegionsRoot>
+</cdfg:DBCdfg>

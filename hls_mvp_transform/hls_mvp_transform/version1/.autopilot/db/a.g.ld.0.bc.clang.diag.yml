@@ -1,0 +1,16 @@
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: source/matrix_mult.cpp, Line: 23, Column: 0 }
+Function:        _Z18matrix_vector_multPfS_S_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        Calc_Col
+  - String:          ''' ('
+  - LoopLoc:         'source/matrix_mult.cpp:66:19'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          matrix_vector_mult
+  - String:          ''' completely with a factor of '
+  - Factor:          '4'
+...

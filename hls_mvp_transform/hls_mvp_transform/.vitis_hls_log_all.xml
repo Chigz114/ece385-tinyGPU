@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vivadoHLSLog:LogRoot xmlns:vivadoHLSLog="www.xilinx.com/vivadoHLSLog">
+  <errorLogs>
+    <logs>
+      <synLog/>
+      <simLog/>
+      <mgLog/>
+      <packageLog/>
+      <csimLog/>
+    </logs>
+  </errorLogs>
+  <warningLogs>
+    <logs>
+      <synLog>
+        <logs message="WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low." projectName="hls_mvp_transform" solutionName="version1" date="2025-11-19T22:20:07.008-0600" type="Warning"/>
+      </synLog>
+      <simLog/>
+      <mgLog/>
+      <packageLog>
+        <logs message="WARNING: [IP_Flow 19-4832] The IP name 'matrix_vector_mult_fmul_32ns_32ns_32_4_max_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.&#xD;" projectName="hls_mvp_transform" solutionName="version1" date="2025-11-19T22:23:13.375-0600" type="Warning"/>
+        <logs message="WARNING: [IP_Flow 19-4832] The IP name 'matrix_vector_mult_fdiv_32ns_32ns_32_16_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.&#xD;" projectName="hls_mvp_transform" solutionName="version1" date="2025-11-19T22:23:12.367-0600" type="Warning"/>
+        <logs message="WARNING: [IP_Flow 19-4832] The IP name 'matrix_vector_mult_fcmp_32ns_32ns_1_2_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.&#xD;" projectName="hls_mvp_transform" solutionName="version1" date="2025-11-19T22:23:12.359-0600" type="Warning"/>
+        <logs message="WARNING: [IP_Flow 19-4832] The IP name 'matrix_vector_mult_fadd_32ns_32ns_32_5_full_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.&#xD;" projectName="hls_mvp_transform" solutionName="version1" date="2025-11-19T22:23:10.344-0600" type="Warning"/>
+      </packageLog>
+      <csimLog/>
+    </logs>
+  </warningLogs>
+</vivadoHLSLog:LogRoot>

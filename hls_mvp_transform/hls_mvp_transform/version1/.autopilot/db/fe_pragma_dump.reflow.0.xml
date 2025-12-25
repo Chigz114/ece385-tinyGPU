@@ -1,0 +1,8 @@
+<pragmas>
+<pragma file="source/matrix_mult.cpp" line="67" pragmaType="unroll" parentfunction="matrix_vector_mult" factor="-1" skip_exit_check="0"/>
+<pragma file="source/matrix_mult.cpp" line="48" pragmaType="pipeline" parentfunction="matrix_vector_mult" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="source/matrix_mult.cpp" line="28" pragmaType="interface" parentfunction="matrix_vector_mult" mode="s_axilite" port="" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="source/matrix_mult.cpp" line="31" pragmaType="interface" parentfunction="matrix_vector_mult" mode="s_axilite" port="mat" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="source/matrix_mult.cpp" line="32" pragmaType="interface" parentfunction="matrix_vector_mult" mode="s_axilite" port="vec_in" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="source/matrix_mult.cpp" line="33" pragmaType="interface" parentfunction="matrix_vector_mult" mode="s_axilite" port="vec_out" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+</pragmas>

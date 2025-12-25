@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="renderer" location="D:/Xilinx/Projects/ece385_final_project_v2/renderer" platform="D:/Xilinx/Projects/ece385_final_project_v2/TopLevel/export/TopLevel/TopLevel.xpfm" platformUID="xilinx:::0.0(custom)" systemProject="renderer_system" sysConfig="TopLevel" runtime="cpp" cpu="standalone_microblaze_0" cpuInstance="microblaze_0" os="standalone" mssSignature="3301a523d817d42ce6085014a4ad6b4d">
+  <configuration name="Debug" id="xilinx.gnu.mb.exe.debug.106570654">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.mb.exe.release.1882171831" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="dhrystone"/>
+</sdkproject:SdkProject>

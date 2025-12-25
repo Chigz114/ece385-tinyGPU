@@ -1,0 +1,53 @@
+# Vivado project artifacts
+**/.Xil/
+**/.Xil/**
+**/.cache/
+**/*.cache/
+**/*.hw/
+**/*.runs/
+**/runs/
+**/simulation/
+**/*.sim/
+**/*.str/
+**/.ipcache/
+**/.ip_user_files/
+**/.srcs/
+**/*.srcs/
+**/*.gen/
+**/*.tmp/
+**/*_prj/
+*.wdb
+*.ltx
+
+# Vivado logs and history
+*.log
+*.jou
+*.backup.jou
+*.backup.log
+*.rpt
+
+# Vitis/SDK metadata and analytics
+.metadata/
+.metadata/**
+.analytics
+.analytics/**
+.sdk/
+**/.sdk/**
+.launches/
+.launches/**
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*.user
+*.orig
+*~
+
+# OS / miscellaneous
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+RemoteSystemsTempFiles/
